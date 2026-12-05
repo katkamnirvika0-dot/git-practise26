@@ -1,3 +1,6 @@
 initial project
+<<<<<<< HEAD
 
 Login Feature Added
+
+data has been updated on github
